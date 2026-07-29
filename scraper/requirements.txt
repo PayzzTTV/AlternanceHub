@@ -1,4 +1,4 @@
-feedparser==6.0.12
+feedparser==6.0.13
 python-dateutil==2.9.0.post0
 python-dotenv>=1.2.2
 supabase>=2.30.0
